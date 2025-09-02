@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> hackhathon</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<!-- Top Bar -->
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid text-secondary ps-5 d-flex justify-content-between">
+    <span>Hello Delicious!</span>
+    <div class="d-flex gap-3">
+      <i class="fa-brands fa-pinterest"></i>
+      <i class="fa-brands fa-facebook-f"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-solid fa-basketball"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg ps-5 mt-3">
+  <a class="navbar-brand" href="#">
+    <img src="./images/logo.png" alt="Logo">
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse justify-content-around" id="navbarNav">
+    <ul class="navbar-nav gap-3">
+      <li class="nav-item"><button type="button" class="btn btn-success px-3">HOME</button></li>
+      <li class="nav-item"><a class="nav-link" href="#">MEGA MENU</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">RECIPES</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">4 VEGANS</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">CONTACTS</a></li>
+    </ul>
+    <i class="fa-solid fa-magnifying-glass text-secondary"></i>
+  </div>
+</nav>
+
+<!-- Hero Grid Section -->
+<div class="section-padding">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 position-relative">
+        <img src="./images/bg2.jpg" class="img-fluid rounded" alt="">
+        <div class="position-absolute bottom-0 start-0 p-4">
+          <h3 class="text-light">Strawberry Cake</h3>
+          <p class="text-light">Simple & Delicious</p>
+          <button type="button" class="btn btn-success btn-lg">See Full Recipe</button>
+        </div>
+      </div>
+      <div class="col-md-6 position-relative">
+        <img src="./images/bg3.jpg" class="img-fluid rounded" alt="">
+        <div class="position-absolute bottom-0 start-0 p-4">
+          <h3 class="text-light">Chinese Noodles</h3>
+          <p class="text-light">Simple & Delicious</p>
+          <button type="button" class="btn btn-success btn-lg">See Full Recipe</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Best Recipes (Now Bootstrap Cards) -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">The Best Recipes</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r1.jpg" class="card-img-top" alt="Sushi Easy Recipe">
+        <div class="card-body text-center">
+          <h5 class="card-title">Sushi Easy Recipe</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r2.jpg" class="card-img-top" alt="Homemade Burger">
+        <div class="card-body text-center">
+          <h5 class="card-title">Homemade Burger</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r3.jpg" class="card-img-top" alt="Vegan Smoothie">
+        <div class="card-body text-center">
+          <h5 class="card-title">Vegan Smoothie</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r4.jpg" class="card-img-top" alt="Calabasa Soup">
+        <div class="card-body text-center">
+          <h5 class="card-title">Calabasa Soup</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r5.jpg" class="card-img-top" alt="Homemade Breakfast">
+        <div class="card-body text-center">
+          <h5 class="card-title">Homemade Breakfast</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="./images/r6.jpg" class="card-img-top" alt="Healthy Fruit Dessert">
+        <div class="card-body text-center">
+          <h5 class="card-title">Healthy Fruit Dessert</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--Best recipe End-->
+
+
+<!--Back img start-->
+
+
+ <section class="cta-area bg-img bg-overlay" style="background-image: url(./images/bg4.jpg);">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12">
+                    
+                    <div class="cta-content text-center">
+                        <h2>Gluten Free Receipies</h2>
+                        <p>Fusce nec ante vitae lacus aliquet vulputate. Donec scelerisque accumsan molestie. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Cras sed accumsan neque. Ut vulputate, lectus vel aliquam congue, risus leo elementum nibh</p>
+                        <a href="#" class="btn delicious-btn">Discover all the receipies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--img End-->
+
+
+
+<!--multiple cards start-->
+
+    <div class="container mt-4">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr1.jpg" class="card-img-top w-25" alt="Homemade Italian Pasta">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Homemade Italian Pasta</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr2.jpg" class="card-img-top w-25" alt="Baked Bread">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Baked Bread</h5>
+                        <p class="card-text">January 04, 2018</p>
+        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr3.jpg" class="card-img-top w-25" alt="Scallops on Salt">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Scallops on Salt</h5>
+                        <p class="card-text">January 04, 2018</p>
+                       
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr4.jpg" class="card-img-top w-25" alt="Fruits on Plate">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Fruits on Plate</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr5.jpg" class="card-img-top w-25" alt="Macaroons">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Macaroons</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr6.jpg" class="card-img-top w-25" alt="Chocolate Tart">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Chocolate Tart</h5>
+                        <p class="card-text">January 04, 2018</p>
+                       
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr7.jpg" class="card-img-top w-25" alt="Berry Dessert">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Berry Dessert</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr8.jpg" class="card-img-top w-25" alt="Zucchini Grilled on Pepper">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Zucchini Grilled on Pepper</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-50">
+                    <img src="./images/sr9.jpg" class="card-img-top w-25" alt="Chicken Salad">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Chicken Salad</h5>
+                        <p class="card-text">January 04, 2018</p>
+                        
+                        <p class="card-text">2 Comments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<!--multiple cards End-->
+
+
+
+
+
+
+
+
+<!-- Big Cards Start -->
+<div class="container my-5">
+  <div class="row g-4 align-items-center">
+
+    <!-- first Card -->
+    <div class="col-12 col-md-4">
+      <div class="card h-100 shadow-sm" id="cardlast">
+        <div class="card-body text-center">
+          <h1 class="text-success">"</h1>
+          <p class="card-text text-dark fs-5 fw-bold fst-italic">
+            Nothing is better than going home to family and eating good food and relaxing
+          </p>
+          <p class="text-dark mt-4">John Smith</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Middle Image + Subscribe -->
+    <div class="col-12 col-md-5 text-center">
+      <img src="./images/bg1.jpg" class="img-fluid rounded mb-3" alt="">
+      <button type="button" class="btn btn-primary btn-lg mb-3">Subscribe</button>
+      <p class="fst-italic">Fusce nec ante vitae lacus aliquet vulputate.</p>
+      <p class="fst-italic">
+        Donec scelerisque accumsan molestie. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+      </p>
+    </div>
+
+    <!-- Right Ad Image -->
+    <div class="col-12 col-md-3 text-center">
+      <img src="./images/add.png" class="img-fluid" alt="Ad">
+    </div>
+
+  </div>
+</div>
+<!-- Big Cards End -->
+
+
+
+
+
+
+
+
+<!--follow us on instagram start-->
+    <div class="container mt-5">
+      <h3 fs-6>Follow us on instagram</h3>
+<div class="row">
+  <div class="col-2"><img class="img-fluid" src="./images/insta1.jpg" alt=""></div>
+  <div class="col-2"><img class="img-fluid" src="./images/insta2.jpg" alt=""></div>
+  <div class="col-2"><img class="img-fluid" src="./images/insta3.jpg" alt=""></div>
+  <div class="col-2"><img class="img-fluid" src="./images/insta4.jpg" alt=""></div>
+  <div class="col-2"><img class="img-fluid" src="./images/insta5.jpg" alt=""></div>
+  <div class="col-2"><img class="img-fluid" src="./images/insta6.jpg" alt=""></div>
+
+
+</div>
+
+
+    </div>
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-body-tertiary mt-5 py-4">
+  <div class="container text-center">
+    <img src="./images/logo.png" alt="Logo" class="mb-3">
+    <div class="d-flex justify-content-center gap-4 mb-3">
+      <i class="fa-brands fa-pinterest"></i>
+      <i class="fa-brands fa-facebook-f"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-solid fa-basketball"></i>
+    </div>
+    <p class="mb-0">Copyright ©2025 All rights reserved | Made with ♥ by Colo</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
